@@ -128,13 +128,8 @@
   color: #6b5a4a;
   }
   
-  footer {
-  background: #3d2c1c;
-  color: white;
-  text-align: center;
-  padding: 25px;
-  margin-top: 40px;
-  }
+  footer { background: #3d2c1c; color: white; text-align: center; padding: 25px; margin-top: 40px;} 
+  footer a { color: white; text-decoration: none; }
   
   @media (max-width: 768px) {
   
